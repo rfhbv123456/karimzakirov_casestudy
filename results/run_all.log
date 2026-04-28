@@ -1,0 +1,137 @@
+2026-04-27 20:23:09,941 device=cpu
+2026-04-27 20:23:09,945 === english ===
+2026-04-27 20:23:12,111 [english] tokenizer sizes: {'word': 10471, 'char': 103, 'bpe': 8000, 'wordpiece': 8000, 'unigram': 6084}
+2026-04-27 20:23:12,151 [english/word] {'vocab_size': 10471, 'avg_seq_len': 12.082, 'median_seq_len': 9.0, 'max_seq_len': 81, 'p95_seq_len': 33.0, 'fertility': 1.0, 'oov_rate_words': 0.148, 'unk_subtoken_rate': 0.148, 'compression_chars_per_token': 4.111, 'tokens_per_word': 1.0}
+2026-04-27 20:23:44,895 epoch 1 loss=1.7675
+2026-04-27 20:24:09,194 epoch 2 loss=1.0750
+2026-04-27 20:24:33,161 epoch 3 loss=0.8698
+2026-04-27 20:24:34,633 [english/word] pos={'accuracy': 0.743, 'macro_f1': 0.644, 'weighted_f1': 0.736, 'vocab_size': 10471, 'train_time_s': 82.5}
+2026-04-27 20:24:34,712 [english/char] {'vocab_size': 103, 'avg_seq_len': 49.669, 'median_seq_len': 37.0, 'max_seq_len': 473, 'p95_seq_len': 139.2, 'fertility': 4.111, 'oov_rate_words': 0.148, 'unk_subtoken_rate': 0.0, 'compression_chars_per_token': 1.0, 'tokens_per_word': 4.111}
+2026-04-27 20:26:27,502 epoch 1 loss=1.9039
+2026-04-27 20:28:23,454 epoch 2 loss=1.3752
+2026-04-27 20:31:00,185 epoch 3 loss=1.1739
+2026-04-27 20:31:10,148 [english/char] pos={'accuracy': 0.616, 'macro_f1': 0.587, 'weighted_f1': 0.602, 'vocab_size': 103, 'train_time_s': 395.4}
+2026-04-27 20:31:10,600 [english/bpe] {'vocab_size': 8000, 'avg_seq_len': 16.831, 'median_seq_len': 13.0, 'max_seq_len': 349, 'p95_seq_len': 45.0, 'fertility': 1.393, 'oov_rate_words': 0.148, 'unk_subtoken_rate': 0.0, 'compression_chars_per_token': 2.951, 'tokens_per_word': 1.393}
+2026-04-27 20:32:01,984 epoch 1 loss=1.8327
+2026-04-27 20:32:50,628 epoch 2 loss=1.1860
+2026-04-27 20:33:38,948 epoch 3 loss=0.9873
+2026-04-27 20:33:43,043 [english/bpe] pos={'accuracy': 0.654, 'macro_f1': 0.595, 'weighted_f1': 0.635, 'vocab_size': 8000, 'train_time_s': 152.4}
+2026-04-27 20:33:43,332 [english/wordpiece] {'vocab_size': 8000, 'avg_seq_len': 17.177, 'median_seq_len': 13.0, 'max_seq_len': 371, 'p95_seq_len': 46.2, 'fertility': 1.422, 'oov_rate_words': 0.148, 'unk_subtoken_rate': 0.0, 'compression_chars_per_token': 2.892, 'tokens_per_word': 1.422}
+2026-04-27 20:34:33,420 epoch 1 loss=1.8365
+2026-04-27 20:35:21,085 epoch 2 loss=1.1661
+2026-04-27 20:36:13,943 epoch 3 loss=0.9669
+2026-04-27 20:36:18,266 [english/wordpiece] pos={'accuracy': 0.668, 'macro_f1': 0.611, 'weighted_f1': 0.654, 'vocab_size': 8000, 'train_time_s': 154.9}
+2026-04-27 20:36:18,651 [english/unigram] {'vocab_size': 6084, 'avg_seq_len': 19.385, 'median_seq_len': 15.0, 'max_seq_len': 369, 'p95_seq_len': 54.0, 'fertility': 1.604, 'oov_rate_words': 0.148, 'unk_subtoken_rate': 0.0, 'compression_chars_per_token': 2.562, 'tokens_per_word': 1.604}
+2026-04-27 20:37:18,485 epoch 1 loss=1.8467
+2026-04-27 20:38:17,692 epoch 2 loss=1.1994
+2026-04-27 20:39:16,295 epoch 3 loss=0.9791
+2026-04-27 20:39:20,982 [english/unigram] pos={'accuracy': 0.681, 'macro_f1': 0.629, 'weighted_f1': 0.672, 'vocab_size': 6084, 'train_time_s': 182.3}
+2026-04-27 20:39:20,982 === finnish ===
+2026-04-27 20:39:26,923 [finnish] tokenizer sizes: {'word': 21568, 'char': 108, 'bpe': 8000, 'wordpiece': 8000, 'unigram': 8000}
+2026-04-27 20:39:27,028 [finnish/word] {'vocab_size': 21568, 'avg_seq_len': 13.55, 'median_seq_len': 12.0, 'max_seq_len': 73, 'p95_seq_len': 30.0, 'fertility': 1.0, 'oov_rate_words': 0.336, 'unk_subtoken_rate': 0.336, 'compression_chars_per_token': 6.33, 'tokens_per_word': 1.0}
+2026-04-27 20:39:58,744 epoch 1 loss=1.7191
+2026-04-27 20:40:32,126 epoch 2 loss=1.2961
+2026-04-27 20:41:03,518 epoch 3 loss=1.1526
+2026-04-27 20:41:05,710 [finnish/word] pos={'accuracy': 0.645, 'macro_f1': 0.474, 'weighted_f1': 0.612, 'vocab_size': 21568, 'train_time_s': 98.7}
+2026-04-27 20:41:05,841 [finnish/char] {'vocab_size': 108, 'avg_seq_len': 85.772, 'median_seq_len': 74.0, 'max_seq_len': 484, 'p95_seq_len': 197.0, 'fertility': 6.33, 'oov_rate_words': 0.336, 'unk_subtoken_rate': 0.0, 'compression_chars_per_token': 1.0, 'tokens_per_word': 6.33}
+2026-04-27 20:44:26,242 epoch 1 loss=1.7728
+2026-04-27 20:47:48,058 epoch 2 loss=1.4866
+2026-04-27 20:51:09,586 epoch 3 loss=1.3568
+2026-04-27 20:51:20,048 [finnish/char] pos={'accuracy': 0.59, 'macro_f1': 0.411, 'weighted_f1': 0.559, 'vocab_size': 108, 'train_time_s': 614.2}
+2026-04-27 20:51:20,407 [finnish/bpe] {'vocab_size': 8000, 'avg_seq_len': 24.527, 'median_seq_len': 21.0, 'max_seq_len': 128, 'p95_seq_len': 54.3, 'fertility': 1.81, 'oov_rate_words': 0.336, 'unk_subtoken_rate': 0.001, 'compression_chars_per_token': 3.497, 'tokens_per_word': 1.81}
+2026-04-27 20:52:08,706 epoch 1 loss=1.7538
+2026-04-27 20:52:54,746 epoch 2 loss=1.3960
+2026-04-27 20:53:39,621 epoch 3 loss=1.2567
+2026-04-27 20:53:42,616 [finnish/bpe] pos={'accuracy': 0.585, 'macro_f1': 0.419, 'weighted_f1': 0.522, 'vocab_size': 8000, 'train_time_s': 142.2}
+2026-04-27 20:53:42,963 [finnish/wordpiece] {'vocab_size': 8000, 'avg_seq_len': 25.433, 'median_seq_len': 22.0, 'max_seq_len': 127, 'p95_seq_len': 57.0, 'fertility': 1.877, 'oov_rate_words': 0.336, 'unk_subtoken_rate': 0.001, 'compression_chars_per_token': 3.372, 'tokens_per_word': 1.877}
+2026-04-27 20:54:33,560 epoch 1 loss=1.7444
+2026-04-27 20:55:21,971 epoch 2 loss=1.3735
+2026-04-27 20:56:10,621 epoch 3 loss=1.2334
+2026-04-27 20:56:14,811 [finnish/wordpiece] pos={'accuracy': 0.601, 'macro_f1': 0.422, 'weighted_f1': 0.531, 'vocab_size': 8000, 'train_time_s': 151.8}
+2026-04-27 20:56:15,271 [finnish/unigram] {'vocab_size': 8000, 'avg_seq_len': 26.915, 'median_seq_len': 23.0, 'max_seq_len': 141, 'p95_seq_len': 60.0, 'fertility': 1.986, 'oov_rate_words': 0.336, 'unk_subtoken_rate': 0.0, 'compression_chars_per_token': 3.187, 'tokens_per_word': 1.986}
+2026-04-27 20:57:08,159 epoch 1 loss=1.7873
+2026-04-27 20:57:58,357 epoch 2 loss=1.4102
+2026-04-27 20:58:48,589 epoch 3 loss=1.2594
+2026-04-27 20:58:52,890 [finnish/unigram] pos={'accuracy': 0.587, 'macro_f1': 0.429, 'weighted_f1': 0.528, 'vocab_size': 8000, 'train_time_s': 157.6}
+2026-04-27 20:58:52,891 === turkish ===
+2026-04-27 20:58:56,246 [turkish] tokenizer sizes: {'word': 13362, 'char': 88, 'bpe': 8000, 'wordpiece': 8000, 'unigram': 8000}
+2026-04-27 20:58:56,339 [turkish/word] {'vocab_size': 13362, 'avg_seq_len': 9.12, 'median_seq_len': 7.0, 'max_seq_len': 47, 'p95_seq_len': 25.0, 'fertility': 1.0, 'oov_rate_words': 0.293, 'unk_subtoken_rate': 0.293, 'compression_chars_per_token': 5.17, 'tokens_per_word': 1.0}
+2026-04-27 20:59:15,311 epoch 1 loss=1.7668
+2026-04-27 20:59:32,633 epoch 2 loss=1.3131
+2026-04-27 20:59:50,991 epoch 3 loss=1.1732
+2026-04-27 20:59:52,040 [turkish/word] pos={'accuracy': 0.623, 'macro_f1': 0.415, 'weighted_f1': 0.581, 'vocab_size': 13362, 'train_time_s': 55.6}
+2026-04-27 20:59:52,085 [turkish/char] {'vocab_size': 88, 'avg_seq_len': 47.149, 'median_seq_len': 31.0, 'max_seq_len': 283, 'p95_seq_len': 141.2, 'fertility': 5.17, 'oov_rate_words': 0.293, 'unk_subtoken_rate': 0.0, 'compression_chars_per_token': 1.0, 'tokens_per_word': 5.17}
+2026-04-27 21:01:31,091 epoch 1 loss=1.7196
+2026-04-27 21:03:13,131 epoch 2 loss=1.3801
+2026-04-27 21:04:51,247 epoch 3 loss=1.2460
+2026-04-27 21:04:56,066 [turkish/char] pos={'accuracy': 0.593, 'macro_f1': 0.357, 'weighted_f1': 0.539, 'vocab_size': 88, 'train_time_s': 304.0}
+2026-04-27 21:04:56,218 [turkish/bpe] {'vocab_size': 8000, 'avg_seq_len': 14.133, 'median_seq_len': 10.0, 'max_seq_len': 76, 'p95_seq_len': 40.05, 'fertility': 1.55, 'oov_rate_words': 0.293, 'unk_subtoken_rate': 0.0, 'compression_chars_per_token': 3.336, 'tokens_per_word': 1.55}
+2026-04-27 21:05:20,580 epoch 1 loss=1.7888
+2026-04-27 21:05:44,886 epoch 2 loss=1.3458
+2026-04-27 21:06:08,756 epoch 3 loss=1.2129
+2026-04-27 21:06:10,373 [turkish/bpe] pos={'accuracy': 0.591, 'macro_f1': 0.388, 'weighted_f1': 0.543, 'vocab_size': 8000, 'train_time_s': 74.2}
+2026-04-27 21:06:10,571 [turkish/wordpiece] {'vocab_size': 8000, 'avg_seq_len': 14.497, 'median_seq_len': 10.0, 'max_seq_len': 80, 'p95_seq_len': 41.05, 'fertility': 1.59, 'oov_rate_words': 0.293, 'unk_subtoken_rate': 0.0, 'compression_chars_per_token': 3.252, 'tokens_per_word': 1.59}
+2026-04-27 21:06:38,102 epoch 1 loss=1.7964
+2026-04-27 21:07:02,269 epoch 2 loss=1.3409
+2026-04-27 21:07:27,904 epoch 3 loss=1.2025
+2026-04-27 21:07:29,629 [turkish/wordpiece] pos={'accuracy': 0.604, 'macro_f1': 0.449, 'weighted_f1': 0.563, 'vocab_size': 8000, 'train_time_s': 79.1}
+2026-04-27 21:07:29,845 [turkish/unigram] {'vocab_size': 8000, 'avg_seq_len': 15.345, 'median_seq_len': 11.0, 'max_seq_len': 83, 'p95_seq_len': 42.05, 'fertility': 1.683, 'oov_rate_words': 0.293, 'unk_subtoken_rate': 0.0, 'compression_chars_per_token': 3.073, 'tokens_per_word': 1.683}
+2026-04-27 21:07:58,126 epoch 1 loss=1.8145
+2026-04-27 21:08:26,357 epoch 2 loss=1.3867
+2026-04-27 21:08:52,121 epoch 3 loss=1.2482
+2026-04-27 21:08:54,084 [turkish/unigram] pos={'accuracy': 0.588, 'macro_f1': 0.405, 'weighted_f1': 0.546, 'vocab_size': 8000, 'train_time_s': 84.2}
+2026-04-27 21:08:54,085 === hungarian ===
+2026-04-27 21:08:56,382 [hungarian] tokenizer sizes: {'word': 7771, 'char': 93, 'bpe': 8000, 'wordpiece': 8000, 'unigram': 5013}
+2026-04-27 21:08:56,463 [hungarian/word] {'vocab_size': 7771, 'avg_seq_len': 23.269, 'median_seq_len': 21.0, 'max_seq_len': 68, 'p95_seq_len': 43.0, 'fertility': 1.0, 'oov_rate_words': 0.371, 'unk_subtoken_rate': 0.371, 'compression_chars_per_token': 5.544, 'tokens_per_word': 1.0}
+2026-04-27 21:09:05,425 epoch 1 loss=2.4098
+2026-04-27 21:09:15,135 epoch 2 loss=1.7060
+2026-04-27 21:09:28,051 epoch 3 loss=1.4303
+2026-04-27 21:09:29,448 [hungarian/word] pos={'accuracy': 0.564, 'macro_f1': 0.328, 'weighted_f1': 0.519, 'vocab_size': 7771, 'train_time_s': 33.0}
+2026-04-27 21:09:29,506 [hungarian/char] {'vocab_size': 93, 'avg_seq_len': 129.002, 'median_seq_len': 119.0, 'max_seq_len': 383, 'p95_seq_len': 256.0, 'fertility': 5.544, 'oov_rate_words': 0.371, 'unk_subtoken_rate': 0.0, 'compression_chars_per_token': 1.0, 'tokens_per_word': 5.544}
+2026-04-27 21:10:33,909 epoch 1 loss=2.2258
+2026-04-27 21:11:37,507 epoch 2 loss=1.8134
+2026-04-27 21:12:38,443 epoch 3 loss=1.6464
+2026-04-27 21:12:42,235 [hungarian/char] pos={'accuracy': 0.463, 'macro_f1': 0.241, 'weighted_f1': 0.403, 'vocab_size': 93, 'train_time_s': 192.7}
+2026-04-27 21:12:42,437 [hungarian/bpe] {'vocab_size': 8000, 'avg_seq_len': 41.541, 'median_seq_len': 39.0, 'max_seq_len': 138, 'p95_seq_len': 78.0, 'fertility': 1.785, 'oov_rate_words': 0.371, 'unk_subtoken_rate': 0.0, 'compression_chars_per_token': 3.105, 'tokens_per_word': 1.785}
+2026-04-27 21:12:55,460 epoch 1 loss=2.3927
+2026-04-27 21:13:07,557 epoch 2 loss=1.7791
+2026-04-27 21:13:19,691 epoch 3 loss=1.5272
+2026-04-27 21:13:21,809 [hungarian/bpe] pos={'accuracy': 0.489, 'macro_f1': 0.291, 'weighted_f1': 0.424, 'vocab_size': 8000, 'train_time_s': 39.4}
+2026-04-27 21:13:22,015 [hungarian/wordpiece] {'vocab_size': 8000, 'avg_seq_len': 42.804, 'median_seq_len': 40.0, 'max_seq_len': 141, 'p95_seq_len': 81.6, 'fertility': 1.839, 'oov_rate_words': 0.371, 'unk_subtoken_rate': 0.001, 'compression_chars_per_token': 3.014, 'tokens_per_word': 1.839}
+2026-04-27 21:13:34,747 epoch 1 loss=2.3860
+2026-04-27 21:13:46,508 epoch 2 loss=1.7638
+2026-04-27 21:13:57,852 epoch 3 loss=1.5100
+2026-04-27 21:13:59,266 [hungarian/wordpiece] pos={'accuracy': 0.496, 'macro_f1': 0.295, 'weighted_f1': 0.434, 'vocab_size': 8000, 'train_time_s': 37.3}
+2026-04-27 21:13:59,479 [hungarian/unigram] {'vocab_size': 5013, 'avg_seq_len': 47.174, 'median_seq_len': 44.0, 'max_seq_len': 157, 'p95_seq_len': 90.0, 'fertility': 2.027, 'oov_rate_words': 0.371, 'unk_subtoken_rate': 0.0, 'compression_chars_per_token': 2.735, 'tokens_per_word': 2.027}
+2026-04-27 21:14:13,701 epoch 1 loss=2.3920
+2026-04-27 21:14:28,055 epoch 2 loss=1.8115
+2026-04-27 21:14:41,837 epoch 3 loss=1.5887
+2026-04-27 21:14:43,483 [hungarian/unigram] pos={'accuracy': 0.488, 'macro_f1': 0.282, 'weighted_f1': 0.428, 'vocab_size': 5013, 'train_time_s': 44.0}
+2026-04-27 21:14:43,483 === chinese ===
+2026-04-27 21:14:48,250 [chinese] tokenizer sizes: {'word': 17617, 'char': 3580, 'bpe': 8000, 'wordpiece': 8000, 'unigram': 8000}
+2026-04-27 21:14:48,325 [chinese/word] {'vocab_size': 17617, 'avg_seq_len': 24.02, 'median_seq_len': 21.5, 'max_seq_len': 97, 'p95_seq_len': 45.05, 'fertility': 1.0, 'oov_rate_words': 0.125, 'unk_subtoken_rate': 0.125, 'compression_chars_per_token': 1.599, 'tokens_per_word': 1.0}
+2026-04-27 21:15:27,309 epoch 1 loss=1.8618
+2026-04-27 21:16:07,018 epoch 2 loss=1.2973
+2026-04-27 21:16:47,067 epoch 3 loss=1.0946
+2026-04-27 21:16:48,108 [chinese/word] pos={'accuracy': 0.7, 'macro_f1': 0.617, 'weighted_f1': 0.691, 'vocab_size': 17617, 'train_time_s': 119.8}
+2026-04-27 21:16:48,159 [chinese/char] {'vocab_size': 3580, 'avg_seq_len': 38.412, 'median_seq_len': 34.0, 'max_seq_len': 156, 'p95_seq_len': 73.05, 'fertility': 1.599, 'oov_rate_words': 0.125, 'unk_subtoken_rate': 0.005, 'compression_chars_per_token': 1.0, 'tokens_per_word': 1.599}
+2026-04-27 21:17:50,375 epoch 1 loss=1.8117
+2026-04-27 21:18:51,497 epoch 2 loss=1.2024
+2026-04-27 21:19:53,586 epoch 3 loss=1.0016
+2026-04-27 21:19:55,306 [chinese/char] pos={'accuracy': 0.721, 'macro_f1': 0.618, 'weighted_f1': 0.704, 'vocab_size': 3580, 'train_time_s': 187.1}
+2026-04-27 21:19:55,547 [chinese/bpe] {'vocab_size': 8000, 'avg_seq_len': 30.622, 'median_seq_len': 27.0, 'max_seq_len': 113, 'p95_seq_len': 61.0, 'fertility': 1.275, 'oov_rate_words': 0.125, 'unk_subtoken_rate': 0.006, 'compression_chars_per_token': 1.254, 'tokens_per_word': 1.275}
+2026-04-27 21:20:44,651 epoch 1 loss=1.9149
+2026-04-27 21:21:34,048 epoch 2 loss=1.3540
+2026-04-27 21:22:21,167 epoch 3 loss=1.1473
+2026-04-27 21:22:22,728 [chinese/bpe] pos={'accuracy': 0.672, 'macro_f1': 0.596, 'weighted_f1': 0.658, 'vocab_size': 8000, 'train_time_s': 147.2}
+2026-04-27 21:22:22,897 [chinese/wordpiece] {'vocab_size': 8000, 'avg_seq_len': 36.48, 'median_seq_len': 32.0, 'max_seq_len': 147, 'p95_seq_len': 70.0, 'fertility': 1.519, 'oov_rate_words': 0.125, 'unk_subtoken_rate': 0.005, 'compression_chars_per_token': 1.053, 'tokens_per_word': 1.519}
+2026-04-27 21:23:24,450 epoch 1 loss=1.8777
+2026-04-27 21:24:23,056 epoch 2 loss=1.2886
+2026-04-27 21:25:21,559 epoch 3 loss=1.0669
+2026-04-27 21:25:23,202 [chinese/wordpiece] pos={'accuracy': 0.708, 'macro_f1': 0.616, 'weighted_f1': 0.693, 'vocab_size': 8000, 'train_time_s': 180.3}
+2026-04-27 21:25:23,399 [chinese/unigram] {'vocab_size': 8000, 'avg_seq_len': 31.174, 'median_seq_len': 28.0, 'max_seq_len': 118, 'p95_seq_len': 63.0, 'fertility': 1.298, 'oov_rate_words': 0.125, 'unk_subtoken_rate': 0.0, 'compression_chars_per_token': 1.232, 'tokens_per_word': 1.298}
+2026-04-27 22:03:40,747 epoch 1 loss=1.9049
+2026-04-27 22:05:50,024 epoch 2 loss=1.3451
+2026-04-27 22:07:57,196 epoch 3 loss=1.1308
+2026-04-27 22:07:58,836 [chinese/unigram] pos={'accuracy': 0.682, 'macro_f1': 0.6, 'weighted_f1': 0.666, 'vocab_size': 8000, 'train_time_s': 2555.4}
+2026-04-27 22:07:58,899 Saved CSVs to C:\Users\karim\labsubmissioms\karimzakirov_casestudy\results

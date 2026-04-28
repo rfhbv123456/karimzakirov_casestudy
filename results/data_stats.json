@@ -1,0 +1,37 @@
+{
+  "english": {
+    "num_sentences": 12544,
+    "num_tokens": 204577,
+    "unique_words": 19674,
+    "avg_sentence_len": 16.308753188775512,
+    "language": "english"
+  },
+  "finnish": {
+    "num_sentences": 12217,
+    "num_tokens": 162815,
+    "unique_words": 49165,
+    "avg_sentence_len": 13.326921502823934,
+    "language": "finnish"
+  },
+  "turkish": {
+    "num_sentences": 3435,
+    "num_tokens": 37522,
+    "unique_words": 13358,
+    "avg_sentence_len": 10.923435225618631,
+    "language": "turkish"
+  },
+  "hungarian": {
+    "num_sentences": 910,
+    "num_tokens": 20166,
+    "unique_words": 7767,
+    "avg_sentence_len": 22.16043956043956,
+    "language": "hungarian"
+  },
+  "chinese": {
+    "num_sentences": 3997,
+    "num_tokens": 98614,
+    "unique_words": 17613,
+    "avg_sentence_len": 24.67200400300225,
+    "language": "chinese"
+  }
+}
